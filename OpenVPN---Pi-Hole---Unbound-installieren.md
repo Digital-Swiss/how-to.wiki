@@ -1,4 +1,6 @@
-
+```bash
+curl -L https://install.pivpn.io | bash
+```
 
 ## Google Cloud Plattform: OpenVPN installieren
 
