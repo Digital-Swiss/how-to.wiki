@@ -24,6 +24,14 @@
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/dFPKoKq7qM8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+### Turbo mit RegEx
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/v1df18q4rGI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+### Pi-Hole: Lokal Auflösen lassen
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/fLR-hr6EDVE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 ## Vorratsdatenspeicherung austricksen
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/wKx5ShFdqKY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
