@@ -10,12 +10,11 @@ Wenn Sie auf der Dragon Con sind, besuchen Sie unseren Tisch im zweiten Stock de
 
 ## Wir geben auch die Wortlisten und das Passwort-Tabellenblatt online frei, damit die Leute zu Hause mitspielen können:
 
-* Spiel der Throne [PDF] [TXT]
-* Star Trek [PDF] [TXT]
-* Star Wars [PDF] [TXT]
-* Harry Potter [PDF] [TXT]
-* Arbeitsblatt für zufällige Passphrasen [PDF]
-
+- Game of Thrones [[PDF](https://www.eff.org/files/2018/08/29/gameofthrones_8k_3column.pdf)] [[TXT](https://www.eff.org/files/2018/08/29/gameofthrones_8k-2018.txt)]
+- Star Trek [[PDF](https://www.eff.org/files/2018/08/29/memory-alpha_8k_3column.pdf)] [[TXT](https://www.eff.org/files/2018/08/29/memory-alpha_8k_2018.txt)]
+- Star Wars [[PDF](https://www.eff.org/files/2018/08/29/starwars_8k_3columns.pdf)] [[TXT](https://www.eff.org/files/2018/08/29/starwars_8k_2018.txt)]
+- Harry Potter [[PDF](https://www.eff.org/files/2018/08/29/harrypotter_8k_3column.pdf)] [[TXT](https://www.eff.org/files/2018/08/29/harrypotter_8k_3column-txt.txt)]
+- Fandom Passphrase Worksheet [[PDF](https://www.eff.org/files/2018/08/29/fandom_diceware_worksheet.pdf)]
 > (Hinweis: Alle Marken innerhalb der Wortliste sind Eigentum der jeweiligen Markeninhaber, die nicht mit der Electronic Frontier Foundation verbunden sind und diese Passwörter weder unterstützen noch billigen).
 
 ## Wie Wir die Wortlisten erstellt haben
